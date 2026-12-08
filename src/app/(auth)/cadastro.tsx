@@ -78,7 +78,7 @@ export default function Cadastro() {
         <Botao titulo="Cadastrar" onPress={aoCadastrar} carregando={enviando} />
       </Cartao>
 
-      <Botao titulo="Voltar para entrar" variante="secundario" onPress={() => router.back()} />
+      <Botao titulo="Voltar para entrar" variante="secundario" onPress={() => (router.canGoBack() ? router.back() : router.replace('/login'))} />
     </Tela>
   );
 }
