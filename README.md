@@ -80,7 +80,7 @@ npx expo start            # pressione "w" para web ou leia o QR code com o app E
 
 ```bash
 npx firebase-tools login
-npx firebase-tools use --add   # escolha o projeto criado no passo 1
+# o projeto padrão já está em .firebaserc (troque se usar outro)
 npm run deploy                 # gera a pasta dist/ e publica hosting + regras
 ```
 
