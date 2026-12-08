@@ -30,6 +30,7 @@ function Navegacao() {
     <Stack screenOptions={{ headerShown: false }}>
       <Stack.Protected guard={logado}>
         <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="senha" />
       </Stack.Protected>
       <Stack.Protected guard={!logado}>
         <Stack.Screen name="(auth)" />

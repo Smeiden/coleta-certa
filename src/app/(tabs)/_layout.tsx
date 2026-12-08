@@ -42,8 +42,6 @@ export default function TabsLayout() {
         name="relatar"
         options={{ title: 'Relatar', tabBarIcon: () => <Icone emoji="💬" /> }}
       />
-      {/* Tela fora da barra de abas, aberta pelo botão na tela inicial. */}
-      <Tabs.Screen name="senha" options={{ href: null, title: 'Alterar senha' }} />
       <Tabs.Protected guard={ehAdmin}>
         <Tabs.Screen
           name="admin"

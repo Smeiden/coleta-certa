@@ -70,7 +70,7 @@ export default function AlterarSenha() {
         <Botao titulo="Salvar nova senha" onPress={salvar} carregando={enviando} />
       </Cartao>
       <Texto suave>Dica: evite datas de aniversário e sequências como 123456.</Texto>
-      <Botao titulo="Voltar" variante="secundario" onPress={() => router.navigate('/')} />
+      <Botao titulo="Voltar" variante="secundario" onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} />
     </Tela>
   );
 }

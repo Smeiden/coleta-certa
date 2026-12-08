@@ -42,3 +42,6 @@ yarn-error.*
 
 # chaves do Firebase
 .env
+
+# cache do deploy do Firebase
+.firebase/
