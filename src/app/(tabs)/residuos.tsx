@@ -50,6 +50,14 @@ export default function Residuos() {
         )
       ) : null}
 
+      <Cartao destaque>
+        <Text style={{ fontSize: 20, fontWeight: '700', color: cores.texto }}>
+          Embalagem suja de comida?
+        </Text>
+        <Texto>• Dá para tirar os restos (pote, lata, garrafa): limpe e coloque na coleta seletiva.</Texto>
+        <Texto>• Não dá para limpar (caixa de pizza engordurada): coloque no orgânico e rejeito.</Texto>
+      </Cartao>
+
       {CATEGORIAS.map((c) => (
         <CartaoCategoria
           key={c.id}
